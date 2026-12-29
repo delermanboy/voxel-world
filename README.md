@@ -1,10 +1,22 @@
-[![体素世界 · 创造 · 生存 · 冒险](showcase/cover.jpg)](https://delermanboy.github.io/voxel-world/)
+<a href="https://delermanboy.github.io/voxel-world/"><img width="100%" src="reel/cover.jpg" alt="体素世界"></a>
 
-# 体素世界
+<p align="center"><a href="https://delermanboy.github.io/voxel-world/"><img width="32.8%" src="reel/open.svg" alt="进入世界"></a><a href="https://delermanboy.github.io/voxel-world/reel/#demo"><img width="32.8%" src="reel/play.svg" alt="搭建浮岛"></a><a href="https://delermanboy.github.io/voxel-world/reel/#film"><img width="32.8%" src="reel/watch.svg" alt="短片 00:13"></a></p>
 
 在浏览器里探索方块地形，选择创造、生存或冒险模式。
 
-**[↗ 在线试玩](https://delermanboy.github.io/voxel-world/)**　 ·　 [界面预览](#界面预览)　 ·　 [本地运行](#本地运行)
+## 搭一块自己的浮岛
+
+选择材质，在等距方块上搭建或拆除。 [打开交互演示 ↗](https://delermanboy.github.io/voxel-world/reel/#demo)
+
+<a href="https://delermanboy.github.io/voxel-world/reel/#demo"><img width="100%" src="reel/interaction.gif" alt="搭一块自己的浮岛"></a>
+
+<sub>这是二维搭建示意，完整游戏建议用电脑打开。</sub>
+
+## 飞过方块森林
+
+进入创造模式，把镜头升到林冠上方。短片使用游戏引擎实时渲染，飞行视角由演示脚本控制。 [观看 13 秒实录 ↗](https://delermanboy.github.io/voxel-world/reel/#film)
+
+<a href="https://delermanboy.github.io/voxel-world/reel/#film"><img width="100%" src="reel/live.gif" alt="选择创造模式 · 升到林冠之上 · 从空中观察方块地形"></a>
 
 ## 选一个世界开始
 
@@ -12,13 +24,14 @@
 | --- | --- | --- |
 | 自由飞行与搭建 | 收集资源、合成装备 | 迷宫逃脱、僵尸围城与首领挑战 |
 
-## 界面预览
+<details>
+<summary>展开原始界面截图</summary>
 
 | 创造模式 | 模式选择 |
 | :---: | :---: |
 | [![创造模式](showcase/detail.jpg)](showcase/detail.jpg) | [![模式选择](showcase/home.jpg)](showcase/home.jpg) |
 
-<sub>封面为游戏概念海报，以上两张为浏览器实机画面。</sub>
+</details>
 
 ## 本地运行
 
