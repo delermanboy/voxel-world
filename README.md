@@ -1,4 +1,4 @@
-[![体素世界 · 创造 · 生存 · 冒险](showcase/cover.svg)](https://delermanboy.github.io/voxel-world/)
+[![体素世界 · 创造 · 生存 · 冒险](showcase/cover.jpg)](https://delermanboy.github.io/voxel-world/)
 
 # 体素世界
 
@@ -6,15 +6,19 @@
 
 **[↗ 在线试玩](https://delermanboy.github.io/voxel-world/)**　 ·　 [界面预览](#界面预览)　 ·　 [本地运行](#本地运行)
 
-## 从这里开始
+## 选一个世界开始
 
-用电脑打开演示，选择「创造模式」。用 WASD 移动，鼠标调整视角，左键拆除方块，右键放置。双击空格切换飞行，按 Esc 暂停。
+| 创造 | 生存 | 冒险 |
+| --- | --- | --- |
+| 自由飞行与搭建 | 收集资源、合成装备 | 迷宫逃脱、僵尸围城与首领挑战 |
 
 ## 界面预览
 
 | 创造模式 | 模式选择 |
 | :---: | :---: |
 | [![创造模式](showcase/detail.jpg)](showcase/detail.jpg) | [![模式选择](showcase/home.jpg)](showcase/home.jpg) |
+
+<sub>封面为游戏概念海报，以上两张为浏览器实机画面。</sub>
 
 ## 本地运行
 
