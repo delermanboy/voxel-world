@@ -2963,14 +2963,9 @@ class Game {
     document.getElementById('deathScreen').classList.remove('visible');
     document.getElementById('resultScreen').classList.remove('visible');
 
-    // Creative: always show debug info
-    if (mode === 'creative') {
-      this.showDebug = true;
-      document.getElementById('debugInfo').classList.add('visible');
-    } else {
-      this.showDebug = false;
-      document.getElementById('debugInfo').classList.remove('visible');
-    }
+    // Keep the first view clear. F3 toggles diagnostics in every mode.
+    this.showDebug = false;
+    document.getElementById('debugInfo').classList.remove('visible');
 
     // Reset state
     this.isFlying = (mode === 'creative') ? false : false;

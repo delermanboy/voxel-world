@@ -1,6 +1,32 @@
-# 体素世界 (Voxel World)
+[![体素世界 · 创造 · 生存 · 冒险](showcase/cover.svg)](https://delermanboy.github.io/voxel-world/)
 
-一个类似 Minecraft 的 Web 3D 体素沙盒游戏，使用 Three.js 构建，单文件 HTML，浏览器直接打开即可运行。
+# 体素世界
+
+在浏览器里探索方块地形，选择创造、生存或冒险模式。
+
+**[↗ 在线试玩](https://delermanboy.github.io/voxel-world/)**　 ·　 [界面预览](#界面预览)　 ·　 [本地运行](#本地运行)
+
+## 从这里开始
+
+用电脑打开演示，选择「创造模式」。用 WASD 移动，鼠标调整视角，左键拆除方块，右键放置。双击空格切换飞行，按 Esc 暂停。
+
+## 界面预览
+
+| 创造模式 | 模式选择 |
+| :---: | :---: |
+| [![创造模式](showcase/detail.jpg)](showcase/detail.jpg) | [![模式选择](showcase/home.jpg)](showcase/home.jpg) |
+
+## 本地运行
+
+在仓库根目录启动一个静态文件服务器。
+
+~~~sh
+python -m http.server 8000
+~~~
+
+打开 [本地页面](http://localhost:8000/index.html)。入口文件为 [`index.html`](index.html)。
+
+首次加载需要联网获取 Three.js。建议使用支持 WebGL 的桌面浏览器。
 
 ## 功能特性
 
@@ -24,23 +50,12 @@
 | 鼠标 | 视角 |
 | 左键(按住) | 破坏方块 |
 | 右键 | 放置方块 |
-| E | 攻击生物/暂停 |
+| E | 打开或关闭背包 |
 | C | 合成台 |
-| Tab | 背包 |
+| 双击空格 | 在创造模式切换飞行 |
 | 1-9 | 切换快捷栏 |
 | F3 | 调试信息 |
 | ESC | 暂停 |
-
-## 运行方式
-
-直接用浏览器打开 `index.html` 即可（需要联网加载 Three.js）。
-
-或使用本地服务器：
-```bash
-cd voxel-world
-python3 -m http.server 8080
-```
-访问 `http://localhost:8080`
 
 ## 技术栈
 
