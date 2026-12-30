@@ -1,6 +1,6 @@
 <a href="https://delermanboy.github.io/voxel-world/"><img width="100%" src="reel/cover.jpg" alt="体素世界"></a>
 
-<p align="center"><a href="https://delermanboy.github.io/voxel-world/"><img width="32.8%" src="reel/open.svg" alt="进入世界"></a><a href="https://delermanboy.github.io/voxel-world/reel/#demo"><img width="32.8%" src="reel/play.svg" alt="搭建浮岛"></a><a href="https://delermanboy.github.io/voxel-world/reel/#film"><img width="32.8%" src="reel/watch.svg" alt="短片 00:13"></a></p>
+<p align="center"><a href="https://delermanboy.github.io/voxel-world/"><img width="32.8%" src="reel/open.svg" alt="进入世界"></a><a href="https://delermanboy.github.io/voxel-world/reel/#demo"><img width="32.8%" src="reel/play.svg" alt="搭建浮岛"></a><a href="https://delermanboy.github.io/delermanboy/watch/voxel-world/"><img width="32.8%" src="reel/watch.svg" alt="短片 00:13"></a></p>
 
 在浏览器里探索方块地形，选择创造、生存或冒险模式。
 
@@ -78,3 +78,7 @@ python -m http.server 8000
 
 - [Three.js](https://threejs.org/) - 3D 渲染引擎
 - 纯 HTML/CSS/JavaScript，无构建工具
+
+---
+
+<sub>[作品放映室](https://delermanboy.github.io/delermanboy/)　 /　 [全部 14 部短片](https://delermanboy.github.io/delermanboy/#works)　 ·　 接着看　[菌邻城下 ↗](https://delermanboy.github.io/delermanboy/watch/gut-city/)</sub>
